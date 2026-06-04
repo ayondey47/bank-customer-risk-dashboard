@@ -1,0 +1,31 @@
+customer_id,name,age,country,account_age_months,current_balance,avg_monthly_transactions,cash_transactions_30d,total_transactions_30d,overdraft_count_12m,loan_balance,pep_flag,high_risk_country
+C001,Alice Morgan,34,USA,48,15000,12,2,18,0,5000,0,0
+C002,Boris Ivanov,52,Russia,8,2500,85,22,60,1,0,1,1
+C003,Carla Santos,28,Brazil,24,8000,20,3,25,0,10000,0,0
+C004,David Chen,45,China,60,45000,15,1,20,0,20000,0,0
+C005,Elena Petrov,38,Russia,5,400,110,30,75,3,0,1,1
+C006,Frank Osei,31,Ghana,36,3200,18,5,22,0,1500,0,0
+C007,Grace Kim,29,South Korea,42,12000,9,1,14,0,0,0,0
+C008,Hassan Al-Rashid,55,UAE,72,88000,22,4,28,0,30000,1,0
+C009,Irina Volkov,41,Russia,14,900,95,28,65,5,2000,0,1
+C010,James Walker,62,USA,96,52000,8,1,12,0,0,0,0
+C011,Kemal Aydin,37,Turkey,30,6700,14,3,19,1,8000,0,0
+C012,Lena Fischer,25,Germany,18,3100,11,2,17,0,0,0,0
+C013,Mohammed Al-Amin,48,Iran,20,1200,65,18,50,2,0,1,1
+C014,Nina Kowalski,33,Poland,55,9800,13,1,16,0,4500,0,0
+C015,Oscar Nunez,21,Mexico,3,250,140,35,90,0,0,0,0
+C016,Paula Martins,44,Portugal,66,21000,10,2,15,0,12000,0,0
+C017,Qasim Shah,50,Pakistan,12,800,75,25,55,4,0,0,1
+C018,Rachel Cohen,39,Israel,84,34000,16,2,21,0,15000,0,0
+C019,Sergei Morozov,57,Russia,9,1500,88,24,62,3,0,1,1
+C020,Tina Nguyen,27,Vietnam,30,4200,17,4,23,0,0,0,0
+C021,Umar Farooq,43,Afghanistan,6,350,92,31,70,2,0,0,1
+C022,Vera Sokolova,36,Ukraine,48,7500,11,2,17,0,3000,0,0
+C023,William Brown,71,USA,120,98000,7,1,10,0,0,0,0
+C024,Xiu Huang,32,China,36,11000,20,3,22,0,6000,0,0
+C025,Yusuf Ibrahim,46,Nigeria,15,2100,55,15,42,1,0,0,1
+C026,Zara Ahmed,29,Bangladesh,24,3800,22,6,28,0,1200,0,1
+C027,Aaron Mitchell,35,USA,72,28000,14,1,18,0,10000,0,0
+C028,Beatrice Rousseau,53,France,90,41000,9,1,13,1,18000,0,0
+C029,Carlos Rivera,40,Venezuela,7,600,78,20,55,4,0,1,1
+C030,Diana Prince,31,USA,60,19500,11,2,16,0,7500,0,0
